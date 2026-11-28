@@ -1,15 +1,23 @@
-
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-    <url>
-        <loc>https://abde4777.github.io/descubrir-nepal/</loc>
-    </url>
-    <url>
-        <loc>https://abde4777.github.io/descubrir-nepal/turismo.html</loc>
-    </url>
-    <url>
-        <loc>https://abde4777.github.io/descubrir-nepal/gastronomia.html</loc>
-    </url>
-    <url>
-        <loc>https://abde4777.github.io/descubrir-nepal/costumbres.html</loc>
-    </url>
+  <url>
+    <loc>https://abde4777.github.io/descubrir-nepal/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://abde4777.github.io/descubrir-nepal/turismo.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abde4777.github.io/descubrir-nepal/gastronomia.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://abde4777.github.io/descubrir-nepal/costumbres.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <priority>0.8</priority>
+  </url>
 </urlset>
