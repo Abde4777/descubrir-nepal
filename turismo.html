@@ -12,9 +12,9 @@
   <link rel="canonical" href="https://abde4777.github.io/descubrir-nepal/turismo.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
-    rel="stylesheet">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" as="style">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="style.css">
 
   <script type="application/ld+json">
@@ -105,10 +105,10 @@
     <div class="header-inner">
       <a class="brand" href="index.html" aria-label="Nepal, volver al inicio">
         <picture>
-          <source type="image/webp" srcset="images/Flag_of_Nepal.webp">
-          <img class="brand-flag"
+          <source type="image/webp" srcset="images/Flag_of_Nepal-49w.webp 49w, images/Flag_of_Nepal-98w.webp 98w, images/Flag_of_Nepal.webp 196w" sizes="49px">
+          <img srcset="images/Flag_of_Nepal-49w.jpg 49w, images/Flag_of_Nepal.jpg 726w" sizes="49px" class="brand-flag"
             src="images/Flag_of_Nepal.jpg"
-            alt="Bandera de Nepal" width="39" height="30">
+            alt="Bandera de Nepal" width="30" height="30">
           </picture>
         <span>NEPAL<span class="brand-sub">TIERRA DE CONTRASTES</span></span>
       </a>
@@ -243,8 +243,8 @@
           <span aria-hidden="true">→</span></a>
       </div>
       <picture>
-        <source type="image/webp" srcset="images/manang.webp">
-        <img src="images/manang.jpg"
+        <source type="image/webp" srcset="images/manang-480w.webp 480w, images/manang-640w.webp 640w, images/manang-768w.webp 768w, images/manang.webp 1400w" sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 1208px) 50vw, 560px">
+        <img srcset="images/manang-480w.jpg 480w, images/manang-640w.jpg 640w, images/manang.jpg 1400w" sizes="(max-width: 560px) calc(100vw - 36px), (max-width: 1208px) 50vw, 560px" src="images/manang.jpg"
           alt="Turistas en el Everest" width="1000" height="750" loading="lazy">
         </picture>
     </section>
@@ -261,8 +261,8 @@
     <div class="footer-inner">
       <a class="brand footer-brand" href="index.html">
         <picture>
-          <source type="image/webp" srcset="images/Flag_of_Nepal.webp">
-          <img loading="lazy" class="brand-flag"
+          <source type="image/webp" srcset="images/Flag_of_Nepal-49w.webp 49w, images/Flag_of_Nepal-98w.webp 98w, images/Flag_of_Nepal.webp 196w" sizes="49px">
+          <img srcset="images/Flag_of_Nepal-49w.jpg 49w, images/Flag_of_Nepal.jpg 726w" sizes="49px" loading="lazy" class="brand-flag"
             src="images/Flag_of_Nepal.jpg"
             alt="Bandera de Nepal" width="39" height="30">
           </picture>
