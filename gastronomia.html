@@ -9,7 +9,7 @@
     content="Descubre la gastronomía de Nepal: dal bhat, momo, sel roti, thukpa y chatamari. Ingredientes, sabores y platos tradicionales nepalíes.">
   <meta name="theme-color" content="#142b45">
   <title>Gastronomía de Nepal | Platos tradicionales y sabores</title>
-  <link rel="icon" type="image/x-icon" href="./favicon.png">
+  <link rel="icon" type="image/png" href="./favicon.png">
   <link rel="canonical" href="https://abde4777.github.io/descubrir-nepal/gastronomia.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,7 +43,7 @@
           "@id": "https://abde4777.github.io/descubrir-nepal/gastronomia.html#article",
           "headline": "Gastronomía de Nepal",
           "description": "Descubre los platos tradicionales de Nepal, sus ingredientes, sabores y la influencia de la diversidad cultural y geográfica del país.",
-          "image": "https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=2000&q=85",
+          "image": "images/gastronomia-schema.webp",
           "mainEntityOfPage": {
             "@id": "https://abde4777.github.io/descubrir-nepal/gastronomia.html#webpage"
           },
@@ -102,9 +102,12 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="index.html" aria-label="Nepal, volver al inicio">
-        <img class="brand-flag"
-          src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Flag_of_Nepal.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"
-          alt="Bandera de Nepal" width="39" height="30">
+        <picture>
+          <source type="image/webp" srcset="images/Flag_of_Nepal.webp">
+          <img class="brand-flag"
+            src="images/Flag_of_Nepal.jpg"
+            alt="Bandera de Nepal" width="39" height="30">
+          </picture>
         <span>NEPAL<span class="brand-sub">TIERRA DE CONTRASTES</span></span>
       </a>
       <nav class="main-nav" aria-label="Navegación principal">
@@ -118,9 +121,12 @@
 
   <main id="contenido">
     <section class="page-hero food-hero">
-      <img class="hero-image"
-        src="https://www.lavanguardia.com/files/article_main_microformat/files/fp/uploads/2022/09/06/63175894865e8.r_d.1039-787-5658.jpeg"
-        alt="Comida variada del Nepal" width="2000" height="1000" fetchpriority="high">
+      <picture>
+        <source type="image/webp" srcset="images/gastronomia-hero.webp">
+        <img class="hero-image"
+          src="images/gastronomia-hero.jpg"
+          alt="Comida variada del Nepal" width="2000" height="1000" fetchpriority="high">
+        </picture>
       <div class="hero-shade"></div>
       <div class="page-hero-content">
         <p class="eyebrow light">Tradición · Ingredientes · Sabor</p>
@@ -141,10 +147,13 @@
     <section class="section-wrap">
       <div class="card-grid two-columns food-grid">
         <article class="content-card">
-          <img
-            src="https://nepalibhancha.dk/wp-content/uploads/revslider/slider-home-6-1/slideshow_4.png"
-            alt="Plato de arroz acompañado de lentejas y verduras al estilo dal bhat" width="1000" height="700"
-            loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="images/plato-nepali.webp">
+            <img
+              src="images/plato-nepali.jpg"
+              alt="Plato de arroz acompañado de lentejas y verduras al estilo dal bhat" width="1000" height="700"
+              loading="lazy">
+            </picture>
           <div class="card-body">
             <p class="card-kicker">Plato cotidiano</p>
             <h2>Dal Bhat</h2>
@@ -155,9 +164,12 @@
         </article>
 
         <article class="content-card">
-          <img
-            src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=1000&q=80"
-            alt="Momos al vapor servidos con salsa picante" width="1000" height="700" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="images/momos.webp">
+            <img
+              src="images/momos.jpg"
+              alt="Momos al vapor servidos con salsa picante" width="1000" height="700" loading="lazy">
+            </picture>
           <div class="card-body">
             <p class="card-kicker">Comida popular</p>
             <h2>Momo</h2>
@@ -168,9 +180,12 @@
         </article>
 
         <article class="content-card">
-          <img
-            src="https://images.rove.me/w_1920,q_85/vn6fhpime8oiwmu21blp/nepal-sel-roti.jpg"
-            alt="Pan tradicional recién preparado y dorado" width="1000" height="700" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="images/sel-roti.webp">
+            <img
+              src="images/sel-roti.jpg"
+              alt="Pan tradicional recién preparado y dorado" width="1000" height="700" loading="lazy">
+            </picture>
           <div class="card-body">
             <p class="card-kicker">Dulce tradicional</p>
             <h2>Sel Roti</h2>
@@ -181,9 +196,12 @@
         </article>
 
         <article class="content-card">
-          <img
-            src="https://assets.sbs.com.au/dims4/default/7c7da4b/2147483647/strip/true/crop/1200x675+0+62/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Ffood%2Fpublic%2F20130701_122_Nepali-Chicken-Thukpa.jpg"
-            alt="Cuenco de sopa caliente con fideos, verduras y hierbas" width="1000" height="700" loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="images/thukpa.webp">
+            <img
+              src="images/thukpa.jpg"
+              alt="Cuenco de sopa caliente con fideos, verduras y hierbas" width="1000" height="700" loading="lazy">
+            </picture>
           <div class="card-body">
             <p class="card-kicker">Cocina de montaña</p>
             <h2>Thukpa</h2>
@@ -194,10 +212,13 @@
         </article>
 
         <article class="content-card">
-          <img
-            src="https://sekaigohan.com/images/sekai-gohan/south-asia/nepal/chatamari/serving.webp"
-            alt="Preparación de una torta salada tradicional con ingredientes frescos" width="1000" height="700"
-            loading="lazy">
+          <picture>
+            <source type="image/webp" srcset="https://sekaigohan.com/images/sekai-gohan/south-asia/nepal/chatamari/serving.webp">
+            <img
+              src="images/plato-nepali.jpg"
+              alt="Preparación de una torta salada tradicional con ingredientes frescos" width="1000" height="700"
+              loading="lazy">
+            </picture>
           <div class="card-body">
             <p class="card-kicker">Herencia newar</p>
             <h2>Chatamari</h2>
@@ -219,9 +240,12 @@
         <a class="text-link" href="costumbres.html">Descubrir las tradiciones de Nepal
           <span aria-hidden="true">→</span></a>
       </div>
-      <img
-        src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBzmXSFNCICx2nYeKfjIEA90In38zYSAIC66nxrGe-LWWEnx7L5fis1f4ksHFGPUwl_FyCRL7C_V2Df0gaMOPye_rvkxemPFJcq2ZQoTdO2NWVCI5PTTtmGBhodet1Sd5Tp3JVirOfiD0/s1600/8ktm.jpg"
-        alt="Mesa con diferentes preparaciones y platos para compartir" width="1000" height="750" loading="lazy">
+      <picture>
+        <source type="image/webp" srcset="images/8ktm.webp">
+        <img
+          src="images/8ktm.jpg"
+          alt="Mesa con diferentes preparaciones y platos para compartir" width="1000" height="750" loading="lazy">
+        </picture>
     </section>
 
     <section class="bottom-cta">
@@ -235,9 +259,12 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <a class="brand footer-brand" href="index.html">
-        <img class="brand-flag"
-          src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Flag_of_Nepal.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original"
-          alt="Bandera de Nepal" width="39" height="30">
+        <picture>
+          <source type="image/webp" srcset="images/Flag_of_Nepal.webp">
+          <img loading="lazy" class="brand-flag"
+            src="images/Flag_of_Nepal.jpg"
+            alt="Bandera de Nepal" width="39" height="30">
+          </picture>
         <span>NEPAL<span class="brand-sub">TIERRA DE CONTRASTES</span></span>
       </a>
       <p>Un recorrido por la cultura, los sabores y los paisajes de Nepal.</p>
